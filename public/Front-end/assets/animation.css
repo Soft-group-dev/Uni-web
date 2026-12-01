@@ -1,0 +1,28 @@
+/* Floating bubble background */
+#bubbles-bg {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  background: radial-gradient(circle at 50% 50%, #ffffff, #f8fafc);
+}
+
+.bubble {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(99, 102, 241, 0.2);
+  animation: float 10s linear infinite;
+  backdrop-filter: blur(5px);
+}
+
+@keyframes float {
+  from {
+    transform: translateY(100vh) scale(1);
+    opacity: 0.8;
+  }
+
+  to {
+    transform: translateY(-10vh) scale(1.3);
+    opacity: 0;
+  }
+}

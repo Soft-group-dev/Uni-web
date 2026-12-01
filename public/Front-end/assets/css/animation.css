@@ -1,0 +1,17 @@
+ #bubbles-bg {
+            position: fixed;
+            inset: 0;
+            z-index: 0;
+            overflow: hidden;
+            background: radial-gradient(circle at 50% 50%, #ffffff, #f8fafc);
+        }
+        .bubble {
+            position: absolute;
+            border-radius: 50%;
+            background: rgba(122, 125, 131, 0.15);
+            animation: float 15s infinite ease-in-out;
+        }
+        @keyframes float {
+            0% { transform: translateY(100vh) scale(0.8); }
+            100% { transform: translateY(-10vh) scale(1.2); }
+        }
